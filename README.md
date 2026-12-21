@@ -30,6 +30,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Prarthana-sudeesh/Leetcode-Problems/tree/master/0002-add-two-numbers) |
+| [1360-number-of-days-between-two-dates](https://github.com/Prarthana-sudeesh/Leetcode-Problems/tree/master/1360-number-of-days-between-two-dates) |
 ## Recursion
 |  |
 | ------- |
@@ -38,6 +39,7 @@
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/Prarthana-sudeesh/Leetcode-Problems/tree/master/0242-valid-anagram) |
+| [1360-number-of-days-between-two-dates](https://github.com/Prarthana-sudeesh/Leetcode-Problems/tree/master/1360-number-of-days-between-two-dates) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Prarthana-sudeesh/Leetcode-Problems/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 ## Greedy
 |  |
